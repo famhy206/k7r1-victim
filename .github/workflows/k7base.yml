@@ -1,0 +1,9 @@
+name: k7base
+on: [push, pull_request]
+permissions: read-all
+jobs:
+  m:
+    runs-on: ubuntu-latest
+    steps:
+      - name: marker
+        run: echo "K7-ACTIONS-RAN event=$GITHUB_EVENT_NAME sha=$GITHUB_SHA actor=$GITHUB_ACTOR"
